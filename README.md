@@ -1,4 +1,4 @@
-# LottieAnimatorControl
+# LottieControl
 
 [English](#english) | [فارسی](#فارسی)
 
