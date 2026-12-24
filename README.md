@@ -1,4 +1,6 @@
-# LottieControl
+# LottieAnimatorControl
+
+![Platform](https://img.shields.io/badge/Platform-Windows-0078D6) ![.NET Framework](https://img.shields.io/badge/.NET%20Framework-4.7.2%2B-512BD4) ![Language](https://img.shields.io/badge/Language-VB.NET-5C2D91) ![Rendering](https://img.shields.io/badge/Rendering-SkiaSharp%20Skottie-orange) ![License](https://img.shields.io/badge/License-MIT-green)
 
 [English](#english) | [فارسی](#فارسی)
 
