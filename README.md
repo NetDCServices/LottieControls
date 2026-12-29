@@ -1,6 +1,13 @@
 # LottieControl
 
-![Platform](https://img.shields.io/badge/Platform-Windows-0078D6) ![.NET Framework](https://img.shields.io/badge/.NET%20Framework-4.7.2%2B-512BD4) ![Language](https://img.shields.io/badge/Language-VB.NET-5C2D91) ![Rendering](https://img.shields.io/badge/Rendering-SkiaSharp%20Skottie-orange) ![License](https://img.shields.io/badge/License-MIT-green)
+![.NET Framework](https://img.shields.io/badge/.NET%20Framework-4.7.2%20%7C%204.8%20%7C%204.8.1-512BD4?logo=dotnet&logoColor=white)
+![Language](https://img.shields.io/badge/language-VB.NET-004B87)
+![UI](https://img.shields.io/badge/UI-WinForms-0078D4)
+![Platform](https://img.shields.io/badge/platform-Windows-0078D6)
+![Control](https://img.shields.io/badge/control-PictureBox-6A737D)
+![Dependencies](https://img.shields.io/badge/NuGet%20dependencies-need-brightgreen)
+![Rendering](https://img.shields.io/badge/Rendering-SkiaSharp%20Skottie-orange)
+![License](https://img.shields.io/badge/License-MIT-green)
 
 <img width="692" height="320" alt="LottieControl" src="https://github.com/user-attachments/assets/31efc0ed-1aa5-4086-82a9-587b05d8ae9e" />
 
