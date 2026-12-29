@@ -5,7 +5,7 @@
 ![UI](https://img.shields.io/badge/UI-WinForms-0078D4)
 ![Platform](https://img.shields.io/badge/platform-Windows-0078D6)
 ![Control](https://img.shields.io/badge/control-PictureBox-6A737D)
-![Dependencies](https://img.shields.io/badge/NuGet%20dependencies-need-brightgreen)
+![Dependencies](https://img.shields.io/badge/NuGet%20dependencies-Need-crimson)
 ![Rendering](https://img.shields.io/badge/Rendering-SkiaSharp%20Skottie-orange)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
